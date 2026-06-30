@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Server Error - Simple E-Commerce Store{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <!-- Error Code -->
+            <div style="font-size: 120px; font-weight: bold; color: #dc3545; margin-bottom: 20px;">
+                500
+            </div>
+
+            <!-- Error Message -->
+            <h1 class="mb-3">Server Error</h1>
+            <p class="lead text-muted mb-5">
+                Oops! Something went wrong on our end. Our team has been notified and is working to fix it.
+            </p>
+
+            <!-- Error Icon -->
+            <div class="mb-5">
+                <i class="fas fa-exclamation-triangle fa-5x text-danger"></i>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mb-4">
+                <a href="{% url 'home' %}" class="btn btn-primary btn-lg me-2">
+                    <i class="fas fa-home"></i> Back to Home
+                </a>
+                <a href="javascript:history.back()" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-chevron-left"></i> Go Back
+                </a>
+            </div>
+
+            <!-- Support Information -->
+            <div class="card border-0 bg-light p-4">
+                <h6 class="mb-3">Contact Support</h6>
+                <p class="mb-2">If this problem persists, please contact our support team:</p>
+                <p class="mb-0">
+                    <strong>Email:</strong> support@eshop.com | 
+                    <strong>Phone:</strong> +1-800-123-4567
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
